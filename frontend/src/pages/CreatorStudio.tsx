@@ -669,10 +669,10 @@ export const CreatorStudio: React.FC = () => {
       </div>
 
       {/* Studio Workspace Layout */}
-      <main className="relative z-20 flex-1 min-h-0 max-w-[1400px] w-full mx-auto p-4 md:p-6 grid grid-cols-1 lg:grid-cols-[300px_1fr_280px] gap-4 items-stretch overflow-y-auto lg:overflow-hidden max-lg:overflow-hidden">
+      <main className="relative z-20 flex-1 min-h-0 max-w-[1400px] w-full mx-auto p-4 md:p-6 grid grid-cols-1 lg:grid-cols-[300px_1fr_280px] gap-4 items-stretch overflow-y-auto lg:overflow-hidden">
 
         {/* PANE 1: INPUT & PHOTO SELECTION */}
-        <section className={`flat-panel p-4 bg-[#181210]/15 backdrop-blur-sm border border-[#f0604f]/25 rounded-lg shadow-xl flex flex-col h-full space-y-3 overflow-hidden min-h-0 ${status !== 'IDLE' ? 'max-lg:hidden' : ''}`}>
+        <section className={`flat-panel p-4 bg-[#181210]/15 backdrop-blur-sm border border-[#f0604f]/25 rounded-lg shadow-xl flex flex-col h-full max-lg:h-auto max-lg:min-h-full space-y-3 overflow-hidden max-lg:overflow-visible min-h-0 ${status !== 'IDLE' ? 'max-lg:hidden' : ''}`}>
           <div>
             <h2 className="text-sm font-medium text-[#fff8f1] mb-0.5">
               Input photo
